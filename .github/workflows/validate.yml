@@ -1,0 +1,55 @@
+name: Validate
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate manifests
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Validate bucket JSON and hashes
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $requiredProps = @('version', 'description', 'homepage', 'license', 'architecture', 'checkver', 'autoupdate')
+          $manifests = Get-ChildItem -Path 'bucket' -Filter '*.json'
+          if ($manifests.Count -eq 0) {
+            throw 'No manifest files found in bucket/.'
+          }
+
+          foreach ($file in $manifests) {
+            Write-Host "Validating $($file.Name)..."
+            $data = Get-Content -Raw -Path $file.FullName | ConvertFrom-Json
+
+            foreach ($prop in $requiredProps) {
+              if (-not ($data.PSObject.Properties.Name -contains $prop) -or [string]::IsNullOrWhiteSpace("$($data.$prop)")) {
+                throw "$($file.Name): missing required property '$prop'."
+              }
+            }
+
+            foreach ($arch in @('64bit', 'arm64')) {
+              $entry = $data.architecture.$arch
+              if ($null -eq $entry) {
+                throw "$($file.Name): missing architecture '$arch'."
+              }
+              if ([string]::IsNullOrWhiteSpace($entry.url)) {
+                throw "$($file.Name): missing URL for architecture '$arch'."
+              }
+              if ($entry.hash -notmatch '^[0-9a-fA-F]{64}$') {
+                throw "$($file.Name): invalid SHA-256 hash for architecture '$arch': '$($entry.hash)'."
+              }
+            }
+          }
+
+          Write-Host "Validated $($manifests.Count) manifest(s)."
