@@ -1,0 +1,50 @@
+{
+  "version": "3.11.0",
+  "description": "Unofficial fork of GlazeWM for Windows with animations, native Direct2D borders, and daily-driver refinements.",
+  "homepage": "https://github.com/zgndia/glazefork",
+  "license": "GPL-3.0-only",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/zgndia/glazefork/releases/download/v3.11.0/glazefork-v3.11.0-portable-x64.zip",
+      "hash": "718737b17089b03380e7482e5ab57fd589ee7ae7a4d92986bc2293e7a87629de"
+    },
+    "arm64": {
+      "url": "https://github.com/zgndia/glazefork/releases/download/v3.11.0/glazefork-v3.11.0-portable-arm64.zip",
+      "hash": "9a8d758eb6811ffebc2c7bfe5811fbd81adca270a809b064dbf61f9ef281340e"
+    }
+  },
+  "bin": [
+    [
+      "glazefork-cli.exe",
+      "glazefork"
+    ],
+    "glazefork-cli.exe"
+  ],
+  "shortcuts": [
+    [
+      "glazefork.exe",
+      "GlazeFork"
+    ]
+  ],
+  "notes": [
+    "Keep glazefork-watcher.exe in the same directory as glazefork.exe (handled automatically by Scoop).",
+    "Existing %USERPROFILE%\\.glzr\\glazewm\\config.yaml files work as-is as an automatic fallback to %USERPROFILE%\\.glazefork\\config.yaml.",
+    "Before upgrading or switching instances, exit any running GlazeFork with: glazefork command wm-exit"
+  ],
+  "checkver": {
+    "github": "https://github.com/zgndia/glazefork"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/zgndia/glazefork/releases/download/v$version/glazefork-v$version-portable-x64.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/zgndia/glazefork/releases/download/v$version/glazefork-v$version-portable-arm64.zip"
+      }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS.txt"
+    }
+  }
+}

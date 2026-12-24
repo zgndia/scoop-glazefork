@@ -1,25 +1,25 @@
-# scoop-glzr
+# scoop-glazefork
 
-Scoop bucket for `zgndia`'s unofficial forks of [GlazeWM](https://github.com/zgndia/glazewm) and [Zebar](https://github.com/zgndia/zebar) (based on upstream [`glzr-io/glazewm`](https://github.com/glzr-io/glazewm) and [`glzr-io/zebar`](https://github.com/glzr-io/zebar)).
+Scoop bucket for `zgndia`'s unofficial forks [GlazeFork](https://github.com/zgndia/glazefork) and [ZeFork](https://github.com/zgndia/zefork) (based on upstream [`glzr-io/glazewm`](https://github.com/glzr-io/glazewm) and [`glzr-io/zebar`](https://github.com/glzr-io/zebar)).
 
 ## Install
 
 ```powershell
-scoop bucket add glzr https://github.com/zgndia/scoop-glzr
-scoop install glzr/glazewm glzr/zebar
+scoop bucket add glazefork https://github.com/zgndia/scoop-glazefork
+scoop install glazefork/glazefork glazefork/zefork
 ```
 
-Or install either package individually (`scoop install glzr/glazewm` or `scoop install glzr/zebar`).
+Or install either package individually (`scoop install glazefork/glazefork` or `scoop install glazefork/zefork`).
 
 ## Update
 
 ```powershell
-glazewm command wm-exit
-scoop update glzr/glazewm glzr/zebar
+glazefork command wm-exit
+scoop update glazefork/glazefork glazefork/zefork
 ```
 
 ## Notes
 
-- Existing `%USERPROFILE%\.glzr\` configs work as-is.
-- These manifests point to unsigned Windows builds published under `zgndia/glazewm` and `zgndia/zebar` with `SHA256SUMS.txt` checksums.
+- Existing `%USERPROFILE%\.glzr\` configs work as-is as automatic fallbacks to `%USERPROFILE%\.glazefork\` and `%USERPROFILE%\.zefork\`.
+- These manifests point to unsigned Windows builds published under `zgndia/glazefork` and `zgndia/zefork` with `SHA256SUMS.txt` checksums.
 - Not affiliated with or endorsed by Glzr Software Pte. Ltd.
