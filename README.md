@@ -1,4 +1,4 @@
-[![Validate](https://github.com/zgndia/scoop-glazefork/actions/workflows/validate.yml/badge.svg)](https://github.com/zgndia/scoop-glazefork/actions/workflows/validate.yml) ![Platform](https://img.shields.io/badge/platform-Windows%20x64%20%2F%20ARM64-blue)
+[![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg)](LICENSE) [![Validate](https://github.com/zgndia/scoop-glazefork/actions/workflows/validate.yml/badge.svg)](https://github.com/zgndia/scoop-glazefork/actions/workflows/validate.yml) ![Platform](https://img.shields.io/badge/platform-Windows%20x64%20%2F%20ARM64-blue)
 
 # scoop-glazefork
 
@@ -50,7 +50,7 @@ scoop update glazefork/glazefork glazefork/zefork
 
 ## License
 
-No separate license file is declared for this bucket repository. The packaged applications ([GlazeFork](https://github.com/zgndia/glazefork) and [ZeFork](https://github.com/zgndia/zefork)) are licensed under `GPL-3.0-only` as declared in their manifests.
+This Scoop bucket is released into the public domain under [The Unlicense](LICENSE). The packaged applications ([GlazeFork](https://github.com/zgndia/glazefork) and [ZeFork](https://github.com/zgndia/zefork)) are licensed separately under `GPL-3.0-only` as declared in their manifests.
 
 ---
 
