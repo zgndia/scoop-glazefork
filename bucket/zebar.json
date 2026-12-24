@@ -1,0 +1,41 @@
+{
+  "version": "3.3.2",
+  "description": "Unofficial fork of Zebar with native Windows CPU/GPU stats, a floating island starter bar, and GlazeWM urgency indicators.",
+  "homepage": "https://github.com/zgndia/zebar",
+  "license": "GPL-3.0-only",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/zgndia/zebar/releases/download/v3.3.2/zebar-v3.3.2-x64.msi",
+      "hash": "08d3baf7c8f6290b92ba2c37554bc5fb457f6da28d3871697f15f094d58fa453"
+    },
+    "arm64": {
+      "url": "https://github.com/zgndia/zebar/releases/download/v3.3.2/zebar-v3.3.2-arm64.msi",
+      "hash": "6c701b4cfa5dd9d00d2b95726f4ef7e8cc82575cd064f34a1d25b545fd5e6148"
+    }
+  },
+  "extract_dir": "PFiles\\glzr.io\\Zebar",
+  "bin": "zebar.exe",
+  "shortcuts": [
+    [
+      "zebar.exe",
+      "Zebar"
+    ]
+  ],
+  "notes": "Existing %USERPROFILE%\\.glzr\\zebar\\ settings and widget packs work as-is.",
+  "checkver": {
+    "github": "https://github.com/zgndia/zebar"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/zgndia/zebar/releases/download/v$version/zebar-v$version-x64.msi"
+      },
+      "arm64": {
+        "url": "https://github.com/zgndia/zebar/releases/download/v$version/zebar-v$version-arm64.msi"
+      }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS.txt"
+    }
+  }
+}
