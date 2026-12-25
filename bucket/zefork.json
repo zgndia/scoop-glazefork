@@ -1,16 +1,16 @@
 {
-  "version": "3.4.2",
+  "version": "3.4.3",
   "description": "Unofficial fork of Zebar with native Windows CPU/GPU stats, a floating island starter bar, and GlazeFork urgency indicators.",
   "homepage": "https://github.com/zgndia/zefork",
   "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/zgndia/zefork/releases/download/v3.4.2/zefork-v3.4.2-x64.msi",
-      "hash": "9db00c53cb2e593843bc232aa01233f0310f72c44bc4a90f72fbb9134f146c4c"
+      "url": "https://github.com/zgndia/zefork/releases/download/v3.4.3/zefork-v3.4.3-x64.msi",
+      "hash": "b177382fbf1cc1d63d2d7c51ec0e116e7703e7c11c5f53327bae195d2a623395"
     },
     "arm64": {
-      "url": "https://github.com/zgndia/zefork/releases/download/v3.4.2/zefork-v3.4.2-arm64.msi",
-      "hash": "0b4a1e8cce87cccf3a2240bf68163eb9ffbf3623c60857680aa2ca9aa4f6081f"
+      "url": "https://github.com/zgndia/zefork/releases/download/v3.4.3/zefork-v3.4.3-arm64.msi",
+      "hash": "3db46ea30a18617c7e650baff8086ab4e01704c0d284b25d2167b0141cc828a7"
     }
   },
   "extract_dir": "PFiles\\ZeFork",
