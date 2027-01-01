@@ -1,41 +1,41 @@
 {
-  "version": "3.4.4",
-  "description": "Unofficial fork of Zebar with native Windows CPU/GPU stats, a floating island starter bar, and GlazeFork urgency indicators.",
-  "homepage": "https://github.com/zgndia/zefork",
-  "license": "GPL-3.0-only",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/zgndia/zefork/releases/download/v3.4.4/zefork-v3.4.4-x64.msi",
-      "hash": "3f4acd7018cd4026e94c5ce8b86d6c2edb47f0db43670ac87068e5349638e469"
-    },
-    "arm64": {
-      "url": "https://github.com/zgndia/zefork/releases/download/v3.4.4/zefork-v3.4.4-arm64.msi",
-      "hash": "1b11dffb791085ec4fd9877cfe0627e130b50226b9630442733834414e64e53b"
-    }
-  },
-  "extract_dir": "PFiles\\ZeFork",
-  "bin": "zefork.exe",
-  "shortcuts": [
-    [
-      "zefork.exe",
-      "ZeFork"
-    ]
-  ],
-  "notes": "Existing %USERPROFILE%\\.glzr\\zebar\\ settings and widget packs work as-is as an automatic fallback to %USERPROFILE%\\.zefork\\.",
-  "checkver": {
-    "github": "https://github.com/zgndia/zefork"
-  },
-  "autoupdate": {
+    "version": "3.4.5",
+    "description": "Unofficial fork of Zebar with native Windows CPU/GPU stats, a floating island starter bar, and GlazeFork urgency indicators.",
+    "homepage": "https://github.com/zgndia/zefork",
+    "license": "GPL-3.0-only",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/zgndia/zefork/releases/download/v$version/zefork-v$version-x64.msi"
-      },
-      "arm64": {
-        "url": "https://github.com/zgndia/zefork/releases/download/v$version/zefork-v$version-arm64.msi"
-      }
+        "64bit": {
+            "url": "https://github.com/zgndia/zefork/releases/download/v3.4.5/zefork-v3.4.5-x64.msi",
+            "hash": "c3da6a78b69b47baf04667c810410bb7ac28480a6ff5109d64ecab611f4460a2"
+        },
+        "arm64": {
+            "url": "https://github.com/zgndia/zefork/releases/download/v3.4.5/zefork-v3.4.5-arm64.msi",
+            "hash": "53dbf6440951585e103dbde6d1becc7177f086048a6d63dcc8890cadf4c9e82c"
+        }
     },
-    "hash": {
-      "url": "$baseurl/SHA256SUMS.txt"
+    "extract_dir": "PFiles\\ZeFork",
+    "bin": "zefork.exe",
+    "shortcuts": [
+        [
+            "zefork.exe",
+            "ZeFork"
+        ]
+    ],
+    "notes": "Existing %USERPROFILE%\\.glzr\\zebar\\ settings and widget packs work as-is as an automatic fallback to %USERPROFILE%\\.zefork\\.",
+    "checkver": {
+        "github": "https://github.com/zgndia/zefork"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/zgndia/zefork/releases/download/v$version/zefork-v$version-x64.msi"
+            },
+            "arm64": {
+                "url": "https://github.com/zgndia/zefork/releases/download/v$version/zefork-v$version-arm64.msi"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
     }
-  }
 }
