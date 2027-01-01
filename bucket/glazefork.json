@@ -1,16 +1,16 @@
 {
-    "version": "3.11.6",
+    "version": "3.11.7",
     "description": "Unofficial fork of GlazeWM for Windows with animations, native Direct2D borders, and daily-driver refinements.",
     "homepage": "https://github.com/zgndia/glazefork",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zgndia/glazefork/releases/download/v3.11.6/glazefork-v3.11.6-portable-x64.zip",
-            "hash": "ac5772d21372d217f8af7cbacae8554d9973008c8b34af4811242cea5a6e5298"
+            "url": "https://github.com/zgndia/glazefork/releases/download/v3.11.7/glazefork-v3.11.7-portable-x64.zip",
+            "hash": "13dcf697a3a01f3b32b090afd2676044c4ecd07579eed8e66dcf15bedbeb6911"
         },
         "arm64": {
-            "url": "https://github.com/zgndia/glazefork/releases/download/v3.11.6/glazefork-v3.11.6-portable-arm64.zip",
-            "hash": "4399a1dc927520b41925a8d5b01792a41578a6d419fb8093ae5ea06f352156d3"
+            "url": "https://github.com/zgndia/glazefork/releases/download/v3.11.7/glazefork-v3.11.7-portable-arm64.zip",
+            "hash": "295a95cb9493ffc3999c40ea69493f9c542f7f570c67b1ad063e2c46969e1ce5"
         }
     },
     "bin": [
